@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Dự Thi: Long Lanh Sắc Màu - Những mảnh ghép rạng rỡ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcf9;
+        }
+        h1, h2, .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .photo-card {
+            transition: transform 0.3s ease;
+        }
+        .photo-card:hover {
+            transform: translateY(-5px);
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="text-gray-800 leading-relaxed">
+
+    <!-- Header -->
+    <header class="py-20 px-6 text-center bg-white border-b border-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <span class="inline-block px-4 py-1 mb-4 text-xs font-semibold tracking-widest uppercase bg-amber-100 text-amber-800 rounded-full">
+                Bài Dự Thi: Long Lanh Sắc Màu
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-gray-900">Những mảnh ghép rạng rỡ</h1>
+            <div class="w-24 h-1 bg-amber-400 mx-auto mb-8"></div>
+            <p class="text-lg md:text-xl text-gray-600 italic max-w-2xl mx-auto serif">
+                "Nơi ánh sáng kể chuyện và sắc màu dệt nên những giấc mơ tuổi thơ."
+            </p>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <main class="max-w-6xl mx-auto px-6 py-16 space-y-32">
+
+        <!-- Ảnh 1 -->
+        <section class="flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2 photo-card">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
+                    <img src="909B75E4-23BB-430B-92D9-D0F8BD32CCD0.jpeg" alt="Nắng sớm bên trang sách" class="w-full h-full object-cover" onerror="this.src='docsach.jpg'">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="text-amber-600 font-semibold tracking-tighter">01. KHÁM PHÁ</span>
+                <h2 class="text-3xl font-bold text-gray-900">Nắng sớm bên trang sách</h2>
+                <p class="text-gray-600 leading-loose">
+                    Dưới tán cây xanh mát, những tia nắng ban mai xuyên qua kẽ lá, tạo nên những đốm sáng lung linh nhảy múa trên trang sách. Ánh sáng tự nhiên không chỉ làm bừng sáng không gian mà còn tôn lên vẻ đẹp trong sáng, tinh khôi của tuổi học trò đang say mê khám phá chân trời tri thức mới.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ảnh 2 -->
+        <section class="flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="w-full md:w-1/2 photo-card">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
+                    <img src="0EF5EF94-E31A-4A14-A86E-83C666BEEF2B.jpeg" alt="Sắc đỏ hy vọng" class="w-full h-full object-cover" onerror="this.src='camhoa.jpg'">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="text-red-600 font-semibold tracking-tighter">02. NIỀM TIN</span>
+                <h2 class="text-3xl font-bold text-gray-900">Sắc đỏ hy vọng</h2>
+                <p class="text-gray-600 leading-loose">
+                    Giữa phông nền xanh mướt của thiên nhiên, tà áo dài đỏ rực rỡ như một nét chấm phá đầy sức sống. Ánh sáng dịu nhẹ của buổi sớm phản chiếu qua những đóa hoa trắng muốt, hòa quyện cùng nụ cười rạng rỡ của em, tạo nên một bản giao hưởng về màu sắc và niềm tin vào một tương lai tươi sáng.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ảnh 3 -->
+        <section class="flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2 photo-card">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
+                    <img src="A67A373D-5000-4D07-AEE4-06833FBDD7F9.jpeg" alt="Lung linh sắc xuân" class="w-full h-full object-cover" onerror="this.src='denlong.jpg'">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="text-orange-600 font-semibold tracking-tighter">03. TRUYỀN THỐNG</span>
+                <h2 class="text-3xl font-bold text-gray-900">Lung linh sắc xuân</h2>
+                <p class="text-gray-600 leading-loose">
+                    Sắc vàng của hoa mai hòa cùng sắc đỏ của lồng đèn truyền thống tạo nên một không gian đậm chất lễ hội. Ánh sáng từ những quả cầu trang trí phản chiếu lung linh, làm mờ đi ranh giới giữa thực và ảo, mang đến một góc nhìn đầy cảm xúc về nét đẹp văn hóa truyền thống được lưu giữ qua ánh mắt trẻ thơ.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ảnh 4 -->
+        <section class="flex flex-col md:flex-row-reverse items-center gap-12">
+            <div class="w-full md:w-1/2 photo-card">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
+                    <img src="10FB6F65-60F6-450A-AE26-8288F526C21C.jpeg" alt="Vũ điệu của nắng" class="w-full h-full object-cover" onerror="this.src='mattroi.jpg'">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="text-blue-600 font-semibold tracking-tighter">04. NĂNG LƯỢNG</span>
+                <h2 class="text-3xl font-bold text-gray-900">Vũ điệu của nắng</h2>
+                <p class="text-gray-600 leading-loose">
+                    Khoảnh khắc rực rỡ nhất khi ánh mặt trời đứng bóng, rọi thẳng xuống hàng cây tạo nên một vầng hào quang chói lọi. Sự tương phản mạnh mẽ giữa những bóng râm và luồng sáng cực đại làm nổi bật lên hình dáng nhỏ nhắn, tràn đầy năng lượng, thể hiện tinh thần vươn lên mạnh mẽ trước thiên nhiên bao la.
+                </p>
+            </div>
+        </section>
+
+        <!-- Ảnh 5 -->
+        <section class="flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full md:w-1/2 photo-card">
+                <div class="aspect-[4/5] overflow-hidden rounded-2xl shadow-2xl">
+                    <img src="18C582DA-C1D5-43F6-935F-D113441DB850.jpeg" alt="Nhịp thời gian" class="w-full h-full object-cover" onerror="this.src='maymay.jpg'">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2 space-y-6">
+                <span class="text-stone-600 font-semibold tracking-tighter">05. TỰ SỰ</span>
+                <h2 class="text-3xl font-bold text-gray-900">Nhịp thời gian</h2>
+                <p class="text-gray-600 leading-loose">
+                    Ánh sáng phòng chụp tập trung làm nổi bật những đường nét cơ khí của chiếc máy may cũ và đôi bàn tay khéo léo. Sự giao thoa giữa ánh sáng hiện đại và hiện vật của quá khứ tạo nên một gam màu trầm ấm, đầy tính tự sự, gợi nhắc về sự tỉ mỉ, kiên trì và vẻ đẹp diệu kỳ của những giá trị lao động bền bỉ qua thời gian.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20 px-6 text-center">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <h2 class="text-3xl font-bold serif italic text-amber-200">Chân Thành Cảm Ơn</h2>
+            <p class="text-gray-400 max-w-xl mx-auto italic">
+                Cảm ơn bạn đã dõi theo những mảnh ghép rạng rỡ của tuổi thơ. Mỗi khoảnh khắc là một kỷ niệm, mỗi ánh sáng là một hy vọng.
+            </p>
+            <div class="pt-8 border-t border-gray-800 text-sm text-gray-500 uppercase tracking-widest">
+                © 2026 Long Lanh Sắc Màu - Candy Pham
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
